@@ -1,4 +1,4 @@
-Welcome to the tec-ARC-SPKR wiki!
+Welcome to the tec-SPARKEEKER wiki!
 
 ## Title
 
@@ -27,6 +27,12 @@ Welcome to the tec-ARC-SPKR wiki!
 ## Acknowledgements
 
 ## References
+
+https://www.kickstarter.com/projects/excelphysics/the-arc-plasma-speaker
+
+https://hackaday.com/2016/03/27/555-plasma-speaker/
+
+https://www.sparkfun.com/news/661
 
 ## Iterate, new hypotheses or predictions
 
